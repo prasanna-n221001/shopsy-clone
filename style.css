@@ -1,0 +1,223 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+body {
+  background-color: rgba(168, 166, 166, 0.341);
+  width: 100%;
+  height: 100vh;
+}
+
+.container {
+  position: relative;
+}
+.search-box-input {
+  border: none;
+  width: 100%;
+  outline: none;
+  font-family: Inter;
+  font-size: larger;
+  margin-left: 5px;
+  background-color: rgba(227, 242, 251, 0.803);
+}
+
+.search-bar {
+  display: flex;
+  background-color: rgba(227, 242, 251, 0.803);
+  height: fit-content;
+  padding: 5px;
+  width: 350px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.nav-1 {
+background-color: white; 
+display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.nav-1 div ,.nav-1 p{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: fit-content;
+  
+}
+
+.nav-2 p {
+  display: flex;
+}
+
+
+
+.nav-2 .pics {
+  border-radius: 50%;
+  height: 1px;
+  width: 70px;
+  height: 70px;
+  border: 2px solid rgb(255, 215, 70);
+}
+
+.nav-2 p {
+  font-size: 20;
+  font-weight: 600;
+}
+
+.drop-down {
+  height: 10px;
+  width: 10px;
+}
+
+.nav-2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding-top: 30px;
+  padding-bottom: 20px;
+  background-color: white;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.slider {
+  margin: 0;
+  width: 100%;
+  height: 40vh;
+  position: relative;
+}
+
+.image img {
+  width: 100%;
+  height: 40vh;
+  object-fit: fill;
+  overflow: hidden;
+}
+
+.dots {
+  background-color: #00000050;
+  width: 8%;
+  height: 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 5px;
+  padding-right: 5px;
+  position: absolute;
+  top: 90%;
+  left: 45%;
+  border-radius: 20px;
+}
+
+.dot {
+  background-color: gray;
+  width: 10%;
+  height: 50%;
+  border-radius: 40%;
+}
+
+.dot:hover,
+.white-dot {
+  background-color: white;
+}
+
+.button {
+  position: absolute;
+  width: 100%;
+  top: 30%;
+  display: flex;
+  vertical-align: center;
+  justify-content: space-between;
+  z-index: 5;
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+.button a {
+  display: flex;
+  font-size: 20px;
+  justify-content: center;
+  background-color: white;
+  height: 80px;
+  width: 40px;
+  text-align: center;
+  align-items: center;
+  color: rgb(182, 179, 179);
+  font-weight: 400;
+  user-select: none;
+}
+
+.champion-categories-upper div {
+  width: 100%;
+  height: 40vh;
+  left: 0%;
+  padding: 2%;
+}
+
+.champion-categories-upper img {
+  margin-top: 0;
+  width: 100%;
+  height: 50%;
+}
+
+.champion-heading {
+  width: 100%;
+  height: 30vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.champion-heading > img {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  top : -110px;
+}
+
+.main {
+  background-color: white;
+}
+
+.champion-grid {
+  padding: 10px;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  grid-template-rows: repeat(2,1fr);
+  max-width: 100%;
+  height: fit-content;
+  position: absolute;
+  top: 250%;
+}
+
+section{
+  margin: 1%;
+}
+
+.dhamaka-div {
+  margin-top: 18rem;
+  width: 100%;
+  height: 10rem;
+}
+
+.dhamaka-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  grid-template-rows: repeat(3,1fr);
+}
+
+.dhamaka-div img {
+  width: 100%;
+  height: 100%;
+}
